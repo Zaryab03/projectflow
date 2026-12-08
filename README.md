@@ -179,28 +179,11 @@ scheduler — no manual refresh needed.
 
 ---
 
-### Contributing
+## About
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+ProjectFlow is a Jira/ClickUp/Asana-style project management layer built on top of ERPNext (Frappe v15). Rather than duplicating ERPNext's Project and Task doctypes, it extends them with the agile, resourcing, risk, financial and reporting workflows modern delivery teams expect, while reusing built-in features like assignments, comments, tags, Kanban, Gantt and costing wherever possible.
 
-```bash
-cd apps/projectflow
-pre-commit install
-```
-
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### Running Tests
-
-```bash
-bench --site your-site run-tests --app projectflow
-```
-
-### License
+Built and maintained by the **Bizloom Academy Team**.
+🌐 [www.bizloom.pk](https://www.bizloom.pk)
 
 mit
